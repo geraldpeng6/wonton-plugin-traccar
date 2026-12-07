@@ -2,7 +2,7 @@
 # 设备协议端口开在局域网（lan.ports），网页经核心网关 OIDC 登录。
 services:
   traccar:
-    image: traccar/traccar:6.17.0@sha256:b32d9346adf46df7c33c58577e17ad60f6feadd1f3cd87c876041f6c79317ef1
+    image: traccar/traccar:6.18.1@sha256:8fb8b477131f9f46987c53e10cc67be98e9d9757acb11402421feaeb39be8b34
     environment:
       TZ: ${TZ}
       # 上游约定（Config.java）：设了这个变量后所有配置键都能用环境变量覆盖，
